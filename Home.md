@@ -1,1 +1,16 @@
-Welcome to the ulap_flutter_weather_app wiki!
+## Tutorials
+* Flutter full course: https://www.youtube.com/watch?v=CzRQ9mnmh44
+
+
+## How to
+* Datetime to string: https://www.woolha.com/tutorials/dart-format-datetime-to-string-examples
+* Epoch to date time: https://www.woolha.com/tutorials/dart-convert-epoch-timestamp-to-datetime-vice-versa
+* Add .env to flutter app: https://www.geeksforgeeks.org/how-to-add-env-file-in-flutter/
+
+## Resources
+* Weather icons: https://www.figma.com/community/file/1059229179375580154/weather-icons-kit
+* Openweather API: https://openweathermap.org/api
+
+## Utilities
+* Color palette: https://colorhunt.co/palettes/dark
+
