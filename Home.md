@@ -6,6 +6,7 @@
 * Datetime to string: https://www.woolha.com/tutorials/dart-format-datetime-to-string-examples
 * Epoch to date time: https://www.woolha.com/tutorials/dart-convert-epoch-timestamp-to-datetime-vice-versa
 * Add .env to flutter app: https://www.geeksforgeeks.org/how-to-add-env-file-in-flutter/
+* Use multiple API on future builder: https://www.edoardovignati.it/how-to-wait-for-multiple-futures-with-futurebuilder-in-flutter/
 
 ## Resources
 * Weather icons: https://www.figma.com/community/file/1059229179375580154/weather-icons-kit
