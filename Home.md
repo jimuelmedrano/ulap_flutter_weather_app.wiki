@@ -14,3 +14,5 @@
 ## Utilities
 * Color palette: https://colorhunt.co/palettes/dark
 
+## Fixes
+* Socket exception issue: https://stackoverflow.com/questions/54551198/how-to-solve-socketexception-failed-host-lookup-www-xyz-com-os-error-no-ad
