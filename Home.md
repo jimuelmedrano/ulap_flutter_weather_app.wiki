@@ -13,6 +13,7 @@
 ## Resources
 * Weather icons: https://www.figma.com/community/file/1059229179375580154/weather-icons-kit
 * Openweather API: https://openweathermap.org/api
+* Philippine Cities/Municipalities: https://github.com/darklight721/philippines/blob/master/cities.json
 
 ## Utilities
 * Color palette: https://colorhunt.co/palettes/dark
