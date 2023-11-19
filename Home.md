@@ -2,6 +2,7 @@
 * Flutter full course: https://www.youtube.com/watch?v=CzRQ9mnmh44
 * Pop up dialog: https://www.youtube.com/watch?v=D6icsXS8NeA
 * Listview with search: https://www.youtube.com/watch?v=ZHdg2kfKmjI
+* Json to object class: https://www.youtube.com/watch?v=dCIOabA6Fa0
 
 
 ## How to
@@ -20,3 +21,4 @@
 
 ## Fixes
 * Socket exception issue: https://stackoverflow.com/questions/54551198/how-to-solve-socketexception-failed-host-lookup-www-xyz-com-os-error-no-ad
+* Overflow error: https://stackoverflow.com/questions/55312583/overflow-error-in-flutter-when-keyboard-open#:~:text=This%20is%20happening%20because%20when,%3A%20Stack(%20fit%3A%20StackFit.
