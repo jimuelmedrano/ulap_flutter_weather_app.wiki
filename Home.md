@@ -1,5 +1,7 @@
 ## Tutorials
 * Flutter full course: https://www.youtube.com/watch?v=CzRQ9mnmh44
+* Pop up dialog: https://www.youtube.com/watch?v=D6icsXS8NeA
+* Listview with search: https://www.youtube.com/watch?v=ZHdg2kfKmjI
 
 
 ## How to
