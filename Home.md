@@ -11,6 +11,7 @@
 * Add .env to flutter app: https://www.geeksforgeeks.org/how-to-add-env-file-in-flutter/
 * Use multiple API on future builder: https://www.edoardovignati.it/how-to-wait-for-multiple-futures-with-futurebuilder-in-flutter/
 * Set state to another class/call function inside other state: https://stackoverflow.com/questions/51798498/flutter-setstate-to-another-class
+* Implement refresh on scroll: https://stackoverflow.com/questions/50195259/refresh-indicator-without-scrollview
 
 
 ## Resources
